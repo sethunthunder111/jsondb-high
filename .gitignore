@@ -61,4 +61,6 @@ artifacts/
 *.tgz
 
 .agent
-npm/
+
+# Documentation (Internal)
+LIMITATIONS.md
